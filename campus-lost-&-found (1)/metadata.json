@@ -1,0 +1,6 @@
+{
+  "name": "Campus Lost & Found",
+  "description": "A lightweight web board to easily post and find lost items in your college or library community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
